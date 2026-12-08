@@ -71,6 +71,8 @@ const aiTools: { name: string; icon: string }[] = [
 ]
 // Thumbnail: screenshot halaman depan tiap website (1280x800, dikecilkan ke 720x450 WebP)
 const projects: { name: string; stack: string; type: string; url?: string; image?: string }[] = [
+  { name: 'Dashboard NextSys PMS', stack: 'Nuxt 3 + TypeScript, Tailwind CSS', type: 'Dashboard' },
+  { name: 'Marketing Dashboard', stack: 'Nuxt 3 + TypeScript, Tailwind CSS', type: 'Dashboard' },
   { name: 'Danapera', stack: 'PHP, WordPress CMS', type: 'Company Profile', url: 'https://danapera.com/id/', image: danaperaImg },
   { name: 'Miss Indonesia 2025', stack: 'Shadcn Vue + Tailwind CSS, Nuxt 3 + TypeScript, VeeValidate + Yup, i18n', type: 'Company Profile', url: 'https://missindonesia.id/', image: missIndonesiaImg },
   { name: 'Enliven', stack: 'PHP, WordPress CMS', type: 'Company Profile', url: 'https://enliven-jakarta.com/', image: enlivenImg },
@@ -236,7 +238,7 @@ const projects: { name: string; stack: string; type: string; url?: string; image
       <p class="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-2">Portfolio</p>
       <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Selected Projects</h2>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 lg:[&>*:last-child:nth-child(3n+1)]:col-start-2">
       <article
         v-for="project in projects"
         :key="project.name"
